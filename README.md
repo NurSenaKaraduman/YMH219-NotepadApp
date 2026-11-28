@@ -5,6 +5,7 @@ Notları bilgisayarda kalıcı olarak saklayan, Windows Forms ile yazılmış bi
 ## Öğrenci
 
 **Nursena Karaduman — 250541046**
+
 Nesne Tabanlı Programlama (YMH219) · Ek Uygulama Ödevi
 
 ## Projenin amacı
@@ -22,11 +23,14 @@ Bu ödevde dosya işlemlerini (`System.IO`) ve serileştirmeyi (`System.Text.Jso
 
 1. Windows 10/11 x64, .NET 10 SDK ve Visual Studio (".NET masaüstü geliştirme" iş yükü) gerekir.
 2. Depoyu klonla:
+
    ```powershell
    git clone https://github.com/NurSenaKaraduman/YMH219-NotepadApp.git
    ```
+
 3. `NotepadApp.slnx` dosyasını Visual Studio'da aç ve F5 ile çalıştır.
-4. Alternatif: `Calistir.cmd` dosyasına çift tıkla ya da terminalde:
+4. Alternatif: `Calistir.cmd` dosyasına çift tıkla ya da proje klasöründeki terminalde şu komutu çalıştır:
+
    ```powershell
    dotnet run --project src/NotepadApp/NotepadApp.csproj
    ```
@@ -67,13 +71,29 @@ Otomatik kaydetme zamanlayıcıyla değil, olaylarla çalışır: notlar arasın
 
 ## Ekran görüntüleri
 
-**Not listesi ve düzenleyici**
+### 1. Not listesi ve yeni not oluşturma
 
-![Not listesi ve düzenleyici](docs/screenshots/01-not-listesi.png)
+Not listesi, başlık ve içerik alanları ile yeni not oluşturma ekranı.
 
-**Arama ve durum mesajı**
+![Not listesi ve yeni not oluşturma](docs/screenshots/01-not-listesi.png)
 
-![Arama ve durum mesajı](docs/screenshots/02-arama-ve-mesaj.png)
+### 2. TXT dışa aktarma
+
+Seçili notun düz metin dosyası olarak kaydedilmesi için açılan dosya kaydetme penceresi.
+
+![TXT dışa aktarma](docs/screenshots/02-txt-disa-aktarma.png)
+
+### 3. Not içeriği ve tarih bilgileri
+
+Listeden seçilen notun başlığı, içeriği, oluşturma ve son düzenleme tarihlerinin gösterilmesi.
+
+![Not içeriği ve tarih bilgileri](docs/screenshots/03-not-icerigi.png)
+
+### 4. Bozuk JSON dosyasının yedeği
+
+Bozuk dosyanın `.bozuk-tarih` adıyla saklandığını ve `notlar.json` dosyasının bulunduğunu gösteren klasör görünümü.
+
+![Bozuk JSON dosyasının yedeği](docs/screenshots/04-bozuk-dosya-yedegi.png)
 
 ## Bilinen sınırlamalar ve geliştirme notları
 
