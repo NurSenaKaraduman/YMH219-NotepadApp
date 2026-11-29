@@ -11,7 +11,7 @@ Not dosyasının yeri: `%AppData%\YMH219-NotepadApp\notlar.json` (Dosya Gezgini'
 - [x] TXT dışa aktarma: seçili not .txt olarak kaydediliyor, dosya Windows Not Defteri'nde Türkçe karakterlerle açılıyor.
 - [x] Arama kutusu: başlık veya içerikte geçen kelimeyle liste süzülüyor.
 - [x] JSON yedeği kaydetme ve yedekten yükleme çalışıyor.
-- [ ] `notlar.json` dosyası silinince uygulama boş defterle açılıyor, hata vermiyor.
+- [x] `notlar.json` dosyası silinince uygulama boş defterle açılıyor, hata vermiyor.
 - [x] `notlar.json` içeriği bozulunca (içine rastgele yazı yazılınca) uygulama kapanmıyor, uyarı veriyor ve bozuk dosyayı `.bozuk-...` adıyla yedekliyor.
 - [ ] Yedekten yükleme sırasında geçerli olmayan bir .json dosyası seçilince hata mesajı gösteriliyor.
-- [ ] Başka bir Windows bilgisayarda temiz klondan çalıştırma.
+- [x] Başka bir Windows bilgisayarda temiz klondan çalıştırma.
